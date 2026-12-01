@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:21:59Z",
+  "updatedAt": "2026-12-01T02:05:44Z",
   "stores": {
     "mpreis": {
       "status": "ok",
@@ -12,7 +12,7 @@
         "status": "ok",
         "verifiedCount": 810,
         "pagesChecked": 32,
-        "updatedAt": "2026-11-30T08:20:13Z",
+        "updatedAt": "2026-12-01T02:03:58Z",
         "error": null,
         "source": "mpreis.at"
       }
@@ -27,7 +27,7 @@
         "status": "stale",
         "verifiedCount": 460,
         "rawProductsScanned": 0,
-        "updatedAt": "2026-11-30T08:20:40Z",
+        "updatedAt": "2026-12-01T02:04:25Z",
         "error": "SPAR FactFinder-Abruf fehlgeschlagen: HTTP Error 400: Bad Request",
         "source": "spar.at / FactFinder",
         "breakdown": {}
@@ -45,7 +45,7 @@
         "status": "ok",
         "productCount": 71,
         "linkableCount": 22,
-        "updatedAt": "2026-11-30T08:22:07Z",
+        "updatedAt": "2026-12-01T02:05:53Z",
         "error": null,
         "source": "T&G Osttirol Flugblatt"
       }
