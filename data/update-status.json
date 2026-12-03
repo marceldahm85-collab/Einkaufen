@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T02:26:36Z",
+  "updatedAt": "2026-12-03T07:19:45Z",
   "stores": {
     "mpreis": {
       "status": "ok",
@@ -10,9 +10,9 @@
       "provider": "heisse-preise.io",
       "promotions": {
         "status": "ok",
-        "verifiedCount": 808,
-        "pagesChecked": 32,
-        "updatedAt": "2026-12-02T02:25:07Z",
+        "verifiedCount": 880,
+        "pagesChecked": 34,
+        "updatedAt": "2026-12-03T07:18:21Z",
         "error": null,
         "source": "mpreis.at"
       }
@@ -27,38 +27,38 @@
         "status": "stale",
         "verifiedCount": 460,
         "rawProductsScanned": 0,
-        "updatedAt": "2026-12-02T02:25:32Z",
+        "updatedAt": "2026-12-03T07:18:45Z",
         "error": "SPAR FactFinder-Abruf fehlgeschlagen: HTTP Error 400: Bad Request",
         "source": "spar.at / FactFinder",
         "breakdown": {}
       }
     },
     "tg": {
-      "status": "ok",
+      "status": "stale",
       "productCount": 73,
       "promotionCount": 74,
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "Unplausibel wenige T&G-Aktionen (0). Vorhandene Daten werden nicht überschrieben.",
       "provider": "tundg.at",
       "scope": "Spezialaktionen + Osttirol-Flugblatt",
       "flyer": {
         "status": "ok",
-        "productCount": 71,
-        "linkableCount": 22,
-        "updatedAt": "2026-12-02T02:26:48Z",
+        "productCount": 68,
+        "linkableCount": 20,
+        "updatedAt": "2026-12-03T07:19:55Z",
         "error": null,
         "source": "T&G Osttirol Flugblatt"
       }
     },
     "billa": {
       "status": "ok",
-      "productCount": 20030,
+      "productCount": 20040,
       "stale": false,
       "error": null,
       "provider": "heisse-preise.io",
       "promotionStale": false,
       "promotionSource": "https://shop.billa.at/aktionen",
-      "promotionCount": 309,
+      "promotionCount": 303,
       "promotionError": null
     },
     "hofer": {
