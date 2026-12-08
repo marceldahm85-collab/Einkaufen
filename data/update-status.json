@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T02:07:15Z",
+  "updatedAt": "2026-12-08T18:26:57Z",
   "stores": {
     "mpreis": {
       "status": "ok",
@@ -10,9 +10,9 @@
       "provider": "heisse-preise.io",
       "promotions": {
         "status": "ok",
-        "verifiedCount": 868,
+        "verifiedCount": 867,
         "pagesChecked": 34,
-        "updatedAt": "2026-12-08T02:05:38Z",
+        "updatedAt": "2026-12-08T18:25:14Z",
         "error": null,
         "source": "mpreis.at"
       }
@@ -27,7 +27,7 @@
         "status": "stale",
         "verifiedCount": 460,
         "rawProductsScanned": 0,
-        "updatedAt": "2026-12-08T02:06:05Z",
+        "updatedAt": "2026-12-08T18:25:41Z",
         "error": "SPAR FactFinder-Abruf fehlgeschlagen: HTTP Error 400: Bad Request",
         "source": "spar.at / FactFinder",
         "breakdown": {}
@@ -45,7 +45,7 @@
         "status": "ok",
         "productCount": 68,
         "linkableCount": 20,
-        "updatedAt": "2026-12-08T02:07:24Z",
+        "updatedAt": "2026-12-08T18:27:07Z",
         "error": null,
         "source": "T&G Osttirol Flugblatt"
       }
